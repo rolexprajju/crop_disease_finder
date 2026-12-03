@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaGuard - Water Leakage Reporting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💧 AquaGuard</h1>
+    <p id="tagline">Save Water, Protect Our Future</p>
+
+    <select id="language" onchange="changeLanguage()">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+        <option value="te">తెలుగు</option>
+        <option value="ta">தமிழ்</option>
+        <option value="ml">മലയാളം</option>
+    </select>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h2 id="welcome">Welcome to AquaGuard!</h2>
+        <p id="description">
+            Report water leakage and help save every drop.
+        </p>
+    </section>
+
+    <section class="form-container">
+        <h2 id="reportTitle">🚰 Report Water Leakage</h2>
+
+        <form id="leakForm">
+
+            <label id="nameLabel">Your Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label id="locationLabel">Leakage Location</label>
+            <input type="text" id="location"
+                   placeholder="Enter location" required>
+
+            <label id="typeLabel">Leakage Type</label>
+            <select id="type" required>
+                <option value="">Select leakage type</option>
+                <option value="Pipe Leakage">Pipe Leakage</option>
+                <option value="Tap Leakage">Tap Leakage</option>
+                <option value="Road Leakage">Road Leakage</option>
+                <option value="Tank Overflow">Tank Overflow</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label id="severityLabel">Leakage Severity</label>
+            <select id="severity" required>
+                <option value="">Select severity</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <label id="messageLabel">Additional Details</label>
+            <textarea id="details"
+                placeholder="Describe the leakage..."></textarea>
+
+            <button type="submit" id="submitBtn">
+                Submit Report
+            </button>
+
+        </form>
+    </section>
+
+    <section class="reports">
+        <h2 id="reportsTitle">📋 Reported Leaks</h2>
+        <div id="reportList">
+            <p id="emptyMessage">No reports submitted yet.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p id="footerText">
+        💧 AquaGuard – Every Drop Counts!
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
